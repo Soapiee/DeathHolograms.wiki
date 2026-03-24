@@ -2,8 +2,8 @@
 | Command | Permission | Description | Default |
 | --- | --- | --- | --- |
 | /adh, /admindh, /adeathholos | `deathholos.admin` | Allows access to the admin command | OP |
-| /tf help | `deathholos.admin` | Access to the admin help command | OP |
-| /tf reload | `deathholos.admin.reload` | Relaods the plugin | None |
+| /adh help | `deathholos.admin` | Access to the admin help command | OP |
+| /adh reload | `deathholos.admin.reload` | Relaods the plugin | None |
 
 # Player Permissions
 | Command | Permission | Description | Default |
