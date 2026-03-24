@@ -1,0 +1,12 @@
+# Admin Commands
+| Command | Permission | Description | Default |
+| --- | --- | --- | --- |
+| /adh, /admindh, /adeathholos | `deathholos.admin` | Allows access to the admin command | OP |
+| /tf help | `deathholos.admin` | Access to the admin help command | OP |
+| /tf reload | `deathholos.admin.reload` | Relaods the plugin | None |
+
+# Player Permissions
+| Command | Permission | Description | Default |
+| --- | --- | --- | --- |
+|  | `deathholos.silentdeath` | A player will die without a hologram spawning | false |
+|  | `deathholos.group.{hologram_group}` | The hologram with this permission, will spawn when the players dies. If one isnt set for a player, the hologram with the lowest priority will spawn. If a player has multiple hologram group permissions, the one with the highest priority will be used. | false |
