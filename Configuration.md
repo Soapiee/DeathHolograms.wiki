@@ -1,0 +1,114 @@
+If you need a clean copy of the config, get it [here](https://github.com/Soapiee/DeathHolos/blob/master/core/src/main/resources/config.yml)
+
+# Settings
+    settings:
+      update_notification: true
+      language: lang_en
+      despawn_time: 20
+      height_above_death_location: 1
+      hologram_on_player_kill_only: false
+      max_hologram_per_player: 5
+
+___
+### Update Notification
+    update_notification: false  
+Default: true  
+Do you want there to be a notification when there is a plugin update available?  
+This includes one sent in console on server startup, and one sent to admins when they log in.
+
+___
+### Language
+    language: lang_nl
+Default: `lang_en`  
+Valid languages: `lang_en`, `lang_es`, `lang_fr`, `lang_de`, `lang_nl`  
+
+___
+### Hologram Duration
+    despawn_time: 60
+Default: 20  
+How long do you want the hologram to remain for? It will despawn after this amount of seconds.
+
+___
+### Hologram Height
+    height_above_death_location: 3
+Default: 0.5  
+How many blocks above the players death location do you want it to spawn.  
+Can be a decimal number. 0.5 is half a block, 1 is a whole block. 
+You can fit 4 lines in one block, so a value of 0.25 would be the minimum.  
+
+___
+### Spawn on PvP only
+    hologram_on_player_kill_only: 3
+Default: false  
+Should holograms **ONLY** spawn when the player dies to another player?  
+If this is set to false, a hologram will spawn when a player to a player, an entity (zombie) or the environment (fall damage)
+
+___
+### Maximum Holograms
+    max_hologram_per_player: 3
+Default: 5  
+The maximum amount of holograms that will spawn per player.  
+If X holograms already exists for a player and they die again, no more will spawn, until atleast one other has despawned.
+This is to prevent server performance abuse from a player dying over and over again.
+
+___
+
+
+# Hologram groups
+    hologram_groups:
+      donator:
+        priority: 1
+        permission: deathholos.group.donator
+        design:
+          - "&a★ ★ ★ ★ ★"
+          - " "
+          - "%player% died to %killer%%cause%"
+          - " "
+          - "&a★ ★ ★ ★ ★"
+      default:
+        priority: 10
+        design:
+          - "&a------"
+          - "%player% died to %killer%%cause%"
+          - "example line 2"
+          - "&a-----"
+___
+### Group Name
+    hologram_groups:
+      donator:
+This can be anything. It is the name of your hologram group.  
+You will use this to indentify the hologram.
+
+___
+### Priority
+    hologram_groups:
+      donator:
+        priority: 1
+This must be a whole number.  
+"1" is the highest priority you can have. Higher value numbers are lower priorities.  
+
+___
+### Permission
+**This field is optional**
+    hologram_groups:
+      donator:
+        priority: 1
+        permission: deathholos.group.donator
+If no permission is set for the group, it will default to `deathholos.group.{hologram_group_name}`. In the above example, it would default to `deathholos.group.donator`.  
+If a player holds multiple group permissions, the plugin will find the highest priority group, and spawn that hologram on their death.  
+
+___
+### Design
+    hologram_groups:
+      donator:
+        priority: 1
+        design:
+        - "&c+-+-+-+-"
+        - "%player% died to %killer%%cause%"
+        - "&c+-+-+-+-"
+This is a list of the lines you want in your hologram.  
+Hex colors and Minecraft colors are supported here.  
+You can use the placeholders `%player%`, `%killer%`, `%cause%` or any PlaceholderAPI placeholder here.  
+IF the player dies to a player, the `%cause%` placeholder will be blank.  
+IF the player dies to anything other than a player the `%killer%` placeholder will be blank.  
+The idea behind this is so, you can use both placeholders to show how they died, regardless of how it happened.
