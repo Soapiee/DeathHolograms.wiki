@@ -108,7 +108,7 @@ ___
         - "&c+-+-+-+-"
 This is a list of the lines you want in your hologram.  
 Hex colors and Minecraft colors are supported here.  
-You can use the placeholders `%player%`, `%killer%`, `%cause%` or any PlaceholderAPI placeholder here.  
+You can use the placeholders `%player%`, `%killer%`, `%cause%` or any [PlaceholderAPI](https://wiki.placeholderapi.com/users/placeholder-list/minecraft/) placeholder here.  
 IF the player dies to a player, the `%cause%` placeholder will be blank.  
 IF the player dies to anything other than a player the `%killer%` placeholder will be blank.  
 The idea behind this is so, you can use both placeholders to show how they died, regardless of how it happened.
