@@ -3,7 +3,7 @@
 | --- | --- | --- | --- |
 | /adh, /admindh, /adeathholos | `deathholos.admin` | Allows access to the admin command | OP |
 | /adh help | `deathholos.admin` | Access to the admin help command | OP |
-| /adh reload | `deathholos.admin.reload` | Relaods the plugin | None |
+| /adh reload | `deathholos.admin.reload` | Reloads the plugin | None |
 
 # Player Permissions
 | Command | Permission | Description | Default |
