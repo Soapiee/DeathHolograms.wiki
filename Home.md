@@ -9,8 +9,6 @@ Welcome to the Wiki! It covers the plugins commands, permissions and how to crea
 If I have missed anything, or if you have any questions please reach out to me!
 </p>  
 
-![a1c3970a9a897c47b3d9264a3d942112](https://github.com/user-attachments/assets/6f262768-90fa-4605-b0c5-0ff740842f9e)
-
 **Spigot Page**: [Coming Soon](https://www.spigotmc.org/resources/biomemastery.130906/)  
 
 ## Support
