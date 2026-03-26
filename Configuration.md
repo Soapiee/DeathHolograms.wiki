@@ -33,8 +33,7 @@ ___
     height_above_death_location: 3
 Default: 0.5  
 How many blocks above the players death location do you want it to spawn.  
-Can be a decimal number. 0.5 is half a block, 1 is a whole block. 
-You can fit 4 lines in one block, so a value of 0.25 would be the minimum.  
+Can be a decimal number. 0.5 is half a block, 1 is a whole block.  
 
 ___
 ### Spawn on PvP only
