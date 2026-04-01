@@ -4,6 +4,8 @@
 | /adh, /admindh, /adeathholos | `deathholos.admin` | Allows access to the admin command | OP |
 | /adh help | `deathholos.admin` | Access to the admin help command | OP |
 | /adh reload | `deathholos.admin.reload` | Reloads the plugin | None |
+| /adh spawn [hologram_group] | `deathholos.admin` | Spawns the hologram at your location | OP |
+| | `deathholos.admin.updatenotif` | Gives the user a notification if the plugin has an update | OP |
 
 # Player Permissions
 | Command | Permission | Description | Default |
