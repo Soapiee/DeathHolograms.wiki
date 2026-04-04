@@ -8,6 +8,7 @@ If you need a clean copy of the config, get it [here](https://github.com/Soapiee
       height_above_death_location: 1
       hologram_on_player_kill_only: false
       max_hologram_per_player: 5
+      prioritize_hologram_hook: true
 
 ___
 ### Update Notification
@@ -49,6 +50,15 @@ Default: 5
 The maximum amount of holograms that will spawn per player.  
 If X holograms already exists for a player and they die again, no more will spawn, until atleast one other has despawned.
 This is to prevent server performance abuse from a player dying over and over again.
+
+___
+### Prioritize Hologram Plugin
+    prioritize_hologram_hook: true
+Default: true  
+If you have "DecentHolograms" installed on your server, should this plugin be prioritized when spawning the death hologram?  
+Set to "false" if you want this plugin to handle holograms.
+
+IMPORTANT: For versions 1.16 - 1.19.3, it is highly recommended that you set this to true and install the DecentHolograms plugin, so it will spawn the holograms. This is due to that plugin using (client based) packets, rather than this plugin using armor stand entities, which could impact server performance if you have a lot of death holograms active at once. If you want more explanation on this, feel free to DM me
 
 ___
 
