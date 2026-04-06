@@ -6,6 +6,39 @@ ___
 Plugin page: [www.spigotmc.org/resources/placeholderapi](https://www.spigotmc.org/resources/placeholderapi.6245/)  
 You can use any PAPI placeholder in side the hologram designs. Just make sure you register the pack where appropriate (`/papi ecloud download <pack_name>`)
 
+### Examples
+<details>
+  <summary>KDR ratio</summary>  
+
+Use `/papi ecloud download statistics` to register this pack.  
+
+![alt](https://i.ibb.co/FqkRWBLC/27e5110edb3f45ca0a41b3645967ee6a-1.gif)
+```
+hologram_groups:
+  kdr:
+    priority: 5
+    design:
+      - "&e%player% died"
+      - "&7KDR -> &a%statistic_player_kills%&7/&c%statistic_deaths%"
+```
+</details>
+<details>
+  <summary>Rainbow placeholder</summary>  
+
+Use `/papi ecloud download RainbowColor` to register this pack.  
+
+![alt](https://i.ibb.co/YBVCVNX8/351a4d5cc947285a465ec4fab44c1c4c-1.gif)
+```
+hologram_groups:
+  rainbow:
+    priority: 4
+    design:
+      - "%RainbowColor_-------------%"
+      - "%RainbowColor_%player% died here%"
+      - "%RainbowColor_-------------%"
+```
+</details>
+
 # DecentHolograms
 <p align="center"> If you are using versions 1.16 - 1.19.3, it is highly recommended that you use this dependency so it controls your holograms. </p>  
 TLDR; If you have alot of death holograms spawned at once, then you may get performance issues when not using this dependency on those versions.  
