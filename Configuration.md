@@ -107,6 +107,16 @@ If no permission is set for the group, it will default to `deathholos.group.{hol
 If a player holds multiple group permissions, the plugin will find the highest priority group, and spawn that hologram on their death.  
 
 ___
+### Sound
+**This field is optional**
+    hologram_groups:
+      donator:
+        priority: 1
+        sound: ENTITY_SHULKER_SHOOT
+If no sound is set, then no sound will be played. This feature is optional. Either remove the field, or set it to "null".  
+You must enter a valid sound. Find them here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+
+___
 ### Design
     hologram_groups:
       donator:
