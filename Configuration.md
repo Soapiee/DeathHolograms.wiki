@@ -99,6 +99,7 @@ This must be a whole number.
 ___
 ### Permission
 **This field is optional**
+
     hologram_groups:
       donator:
         priority: 1
@@ -109,6 +110,7 @@ If a player holds multiple group permissions, the plugin will find the highest p
 ___
 ### Sound
 **This field is optional**
+
     hologram_groups:
       donator:
         priority: 1
