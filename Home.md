@@ -10,6 +10,8 @@ If I have missed anything, or if you have any questions please reach out to me!
 </p>  
 
 **Spigot Page**: [https://www.spigotmc.org/resources/death-holograms-1-16-26-1.133766/](https://www.spigotmc.org/resources/death-holograms-1-16-26-1.133766/)  
+**Hangar Page**: [https://hangar.papermc.io/Soapiee/DeathHolograms](https://hangar.papermc.io/Soapiee/DeathHolograms)  
+**Modrinth Page**: [https://modrinth.com/plugin/deathhologram](https://modrinth.com/plugin/deathhologram)  
 
 ## Support
 1. [My Discord](https://discord.com/users/152044111153594369)  
