@@ -119,3 +119,63 @@ hologram_groups:
     - "<#ANIM:typewriter>use the Decent Holograms hook</#ANIM>"
 ```
 </details>
+
+
+# FancyHolograms
+<p align="center"> Use this plugin if you want to use MiniMessages in your holograms </p>  
+
+If you are using Paper (Not Spigot) and 1.19.4 or above, then you can hook DeathHolograms with FancyHolograms to take advantage of their MiniMessage support.  
+Plugin page: [https://modrinth.com/plugin/fancyholograms](https://modrinth.com/plugin/fancyholograms)
+
+
+### Limitations
+You cannot use the "Click", "Hover", "Keybind", "Insersion", or "Selector" features of MiniMessages/FancyHolograms. 
+
+### Benefits
+It gives you the ability to use MiniMesasges inside your holograms. This means you can use things like shadows, player heads, gradients, new fonts (when using custom texture packs), NBT data and more([see the MiniMessages Wiki](https://docs.papermc.io/adventure/minimessage/format/)) inside the hologram designs.
+
+### Examples
+<details>
+  <summary>Hex Hologram</summary>  
+
+![alt](https://i.ibb.co/7xj76BGX/9d3711b7c028e8421e70676b127dd4c0-1.gif)
+
+```
+hologram_groups:
+  fancyHoloHexcolour:
+    priority: 10
+    design:
+      - "<#ff8e1c>%killer%%cause%"
+      - "<#db162a>killed"
+      - "<#6632ab>%player% here"
+```
+</details>
+<details>
+  <summary>Shadow Hologram</summary>  
+
+![alt](https://i.ibb.co/qF0t5fx8/9582fae19bad3e0ff889c1c653659fa3-1.gif)
+
+```
+hologram_groups:
+  fancyHoloShadow:
+    priority: 5
+    design:
+      - "<shadow:red>This is <shadow:aqua:0.5>a shadow</shadow>!"
+      - "<yellow><shadow:white>%player% died here</shadow>!"
+```
+</details>
+<details>
+  <summary>Heads</summary>  
+
+![alt](https://i.ibb.co/F4h5T2ZK/920fb3e2c1eef0ef10bf83fb7616d5d5-1.gif)
+
+```
+hologram_groups:
+   heads:
+    priority: 30
+    design:
+      - "&r<head:%killer%> %killer%"
+      - "killed"
+      - "&r<head:%player%> %player%"
+```
+</details>
