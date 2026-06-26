@@ -135,7 +135,7 @@ Plugin page: [https://modrinth.com/plugin/fancyholograms](https://modrinth.com/p
 You cannot use the "Click", "Hover", "Keybind", "Insersion", or "Selector" features of MiniMessages/FancyHolograms. 
 
 ### Benefits
-It gives you the ability to use MiniMesasges inside your holograms. This means you can use things like shadows, player heads, gradients, new fonts (when using custom texture packs), NBT data and more([see the MiniMessages Wiki](https://docs.papermc.io/adventure/minimessage/format/)) inside the hologram designs.
+It gives you the ability to use MiniMesasges inside your holograms. This means you can use things like shadows, player heads, gradients, new fonts (when using custom texture packs), NBT data and more ([see the MiniMessages Wiki](https://docs.papermc.io/adventure/minimessage/format/)) inside the hologram designs.
 
 ### Examples
 <details>
