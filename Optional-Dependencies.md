@@ -39,6 +39,8 @@ hologram_groups:
 ```
 </details>
 
+___
+
 # DecentHolograms
 <p align="center"> If you are using versions 1.16 - 1.19.3, it is highly recommended that you use this dependency so it controls your holograms. </p>  
 TLDR; If you have alot of death holograms spawned at once, then you may get performance issues when not using this dependency on those versions.  
@@ -120,6 +122,7 @@ hologram_groups:
 ```
 </details>
 
+___
 
 # FancyHolograms
 <p align="center"> Use this plugin if you want to use MiniMessages in your holograms </p>  
