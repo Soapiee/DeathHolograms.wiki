@@ -22,3 +22,4 @@ If the message field is not listed here, there are no intergrated placeholders a
 | `invalid_group_design` | `%group_identifier%%` |
 | `group_created` | `%group_identifier%%` |
 | `admin_help` | `%cmd_label%%` |
+| `admin_version` | `%version%` |
