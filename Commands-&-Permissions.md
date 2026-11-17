@@ -15,4 +15,4 @@
 | /dh, /deathh, /deathholos, /deathholograms | `deathholos.player` | A player will die without a hologram spawning | true |
 | /dh view |  | A player can view which death hologram is currently active for them | true |
 | /dh view [player] | `deathholos.player.others` | A player can view other players active death hologram | true |
-| /dh select [deathhologram_id] |  | If the 'selector' hologram spawning system is enabled, then players can select which hologram they want to use with this command. If the `priority` hologram spawning system is enabled, then this command will be disabled | true |
+| /dh select [deathhologram_id] |  | If the `selector` hologram spawning system is enabled, then players can select which hologram they want to use with this command.  <br>If the `priority` hologram spawning system is enabled, then this command will be disabled | true |
