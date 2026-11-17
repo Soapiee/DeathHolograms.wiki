@@ -17,9 +17,15 @@ If the message field is not listed here, there are no intergrated placeholders a
 | --- | --- |
 | `invalid_group_priority` | `%group_identifier%%` |
 | `duplicate_group_priority` | `%group_identifier%%` |
+| `duplicate_group_id` | `%group_identifier%%` |
 | `invalid_group_permission` | `%group_identifier%%` |
 | `invalid_group_sound` | `%group_identifier%%` |
 | `invalid_group_design` | `%group_identifier%%` |
 | `group_created` | `%group_identifier%%` |
+| `hologram_selected_success` | `%group_identifier%%` |
+| `holo_view` | `%group_identifier%%` |
+| `holo_view_other` | `%player_name%`, `%group_identifier%%` |
+| `holo_view_error_other` | `%player_name%%` |
+| `player_help` | `%cmd_label%%` |
 | `admin_help` | `%cmd_label%%` |
 | `admin_version` | `%version%` |
