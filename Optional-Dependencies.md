@@ -42,8 +42,8 @@ hologram_groups:
 ___
 
 # DecentHolograms
-<p align="center"> If you are using versions 1.16 - 1.19.3, it is highly recommended that you use this dependency so it controls your holograms. </p>  
-TLDR; If you have alot of death holograms spawned at once, then you may get performance issues when not using this dependency on those versions.  
+<p align="center"> If you are using versions 1.16 - 1.19.3, it is highly recommended that you use this dependency so it controls the spawning of your holograms. </p>  
+If you have alot of death holograms spawned at once, then you may get performance issues when not using this dependency on those versions.  
 
 DecentHolograms uses packets to spawn holograms on all server versions. DeathHolograms only uses packets to spawn holograms above 1.19.4, in the versions below, it uses invisble armor stands (which are classed as entities). Packets > Entities. When you have alot of entities it can impact server performance.  
 Plugin page: [https://www.spigotmc.org/resources/decentholograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-21-11-papi-support-no-dependencies.96927/)
