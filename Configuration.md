@@ -4,6 +4,7 @@ If you need a clean copy of the config, get it [here](https://github.com/Soapiee
     settings:
       update_notification: true
       language: lang_en
+      hologram_spawning_system: priority
       despawn_time: 20
       height_above_death_location: 1
       hologram_on_player_kill_only: false
@@ -22,6 +23,22 @@ ___
     language: lang_nl
 Default: `lang_en`  
 Valid languages: `lang_en`, `lang_es`, `lang_fr`, `lang_de`, `lang_nl`  
+
+___
+### Selection System
+    hologram_spawning_system: selector  
+Default: `priority`  
+Valid options: `priority`, `selector`  
+
+This settings tells the plugin how to decide which death hologram to spawn for a player who has permissions for multiple holograms. This setting cannot be changed with a plugin reload, the server must be restarted.
+  
+**Priority**  
+The hologram with the highest priority (lowest number) will be used. You must set a priority value for each hologram group.
+If they lose permission to their active hologram, then the next higher priority hologram (that they have permission to) will be used.
+
+**Selector**  
+The player must select which death hologram they want to use. To do this they can use the command `/deathholos select <hologram_id>`.  
+If they lose permission to their active hologram, then a new one (that they have permission to) will be selected at random.
 
 ___
 ### Hologram Duration
@@ -74,7 +91,7 @@ ___
           - "%player% died to %killer%%cause%"
           - " "
           - "&a★ ★ ★ ★ ★"
-      default:
+      basic:
         priority: 10
         design:
           - "&a------"
@@ -90,6 +107,8 @@ You will use this to indentify the hologram.
 
 ___
 ### Priority
+**This field is only valid when using the priority hologram spawning system (see setting above)**
+
     hologram_groups:
       donator:
         priority: 1
@@ -103,9 +122,8 @@ ___
     hologram_groups:
       donator:
         priority: 1
-        permission: deathholos.group.donator
-If no permission is set for the group, it will default to `deathholos.group.{hologram_group_name}`. In the above example, it would default to `deathholos.group.donator`.  
-If a player holds multiple group permissions, the plugin will find the highest priority group, and spawn that hologram on their death.  
+        permission: deathholos.hologram.permission
+If no permission is set for the group, it will default to `deathholos.group.{hologram_group_name}`. In the above example, it would default to `deathholos.group.donator` if a permission node wasnt set up.  
 
 ___
 ### Sound
