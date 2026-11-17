@@ -23,4 +23,5 @@ If I have missed anything, or if you have any questions please reach out to me!
 2. Place the .jar file inside your "/Plugins" folder on your Minecraft server.
 3. Start the server.
 4. Edit the "config.yml" to set how the holograms look, and add new ones!
-5. Run the reload command ("/adeathholos reload") and die in game.
+5. Run the reload command ("/adeathholos reload") to update your new creations.
+6. Add the hologram permissions to yourself (or your players) and then die in game :)
