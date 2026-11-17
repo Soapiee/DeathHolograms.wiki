@@ -37,7 +37,8 @@ The hologram with the highest priority (lowest number) will be used. You must se
 If they lose permission to their active hologram, then the next higher priority hologram (that they have permission to) will be used.
 
 **Selector**  
-The player must select which death hologram they want to use. To do this they can use the command `/deathholos select <hologram_id>`.  
+!! This only works in 1.15 and above !!  
+The player must select which death hologram they want to use. To do this they can use the command `/deathholos select <hologram>`.  
 If they lose permission to their active hologram, then a new one (that they have permission to) will be selected at random.
 
 ___
