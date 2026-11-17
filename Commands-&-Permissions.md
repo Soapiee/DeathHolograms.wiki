@@ -11,5 +11,8 @@
 # Player Permissions
 | Command | Permission | Description | Default |
 | --- | --- | --- | --- |
-|  | `deathholos.silentdeath` | A player will die without a hologram spawning | false |
-|  | `deathholos.group.{hologram_group}` | The hologram with this permission, will spawn when the players dies. If one isnt set for a player, the hologram with the lowest priority will spawn. If a player has multiple hologram group permissions, the one with the highest priority will be used. | false |
+|  | `deathholos.group.{hologram_group}` | Gives a player access to the death hologram attached to this permission. | false |
+| /dh, /deathh, /deathholos, /deathholograms | `deathholos.player` | A player will die without a hologram spawning | true |
+| /dh view |  | A player can view which death hologram is currently active for them | true |
+| /dh view [player] | `deathholos.player.others` | A player can view other players active death hologram | true |
+| /dh select [deathhologram_id] |  | If the 'selector' hologram spawning system is enabled, then players can select which hologram they want to use with this command. If the `priority` hologram spawning system is enabled, then this command will be disabled | true |
