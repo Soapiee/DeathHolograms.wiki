@@ -6,6 +6,7 @@
 | /adh version | `deathholos.admin` | Displays the version of the plugin | OP |
 | /adh reload | `deathholos.admin.reload` | Reloads the plugin | OP |
 | /adh spawn [hologram_group] | `deathholos.admin` | Spawns the hologram at your location | OP |
+| /adh select [player] [hologram_group] | `deathholos.admin` | Select a hologram for a player. <br>If the `priority` hologram spawning system is enabled, then this command will be disabled | OP |
 | | `deathholos.admin.updatenotif` | Gives the user a notification if the plugin has an update | OP |
 
 # Player Permissions
@@ -16,3 +17,5 @@
 | /dh view |  | A player can view which death hologram is currently active for them | true |
 | /dh view [player] | `deathholos.player.others` | A player can view other players active death hologram | true |
 | /dh select [deathhologram_id] |  | If the `selector` hologram spawning system is enabled, then players can select which hologram they want to use with this command.  <br>If the `priority` hologram spawning system is enabled, then this command will be disabled | true |
+| /dh disable |  | Players can disable their death hologram with this command | true |
+| /dh enable |  | Use this command to re-enable your death hologram | true |
