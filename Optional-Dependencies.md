@@ -4,6 +4,14 @@ ___
 
 # PlaceholderAPI
 Plugin page: [www.spigotmc.org/resources/placeholderapi](https://www.spigotmc.org/resources/placeholderapi.6245/)  
+
+### DeathHologram Placeholders
+Use the following PAPI placeholder in other plugins (e.g scoreboards, tablist):
+| Placeholder | Description |
+| --- | --- |
+| `%deathholograms_active%` | Returns the players active death hologram |
+
+### Other Placeholders
 You can use any PAPI placeholder in side the hologram designs. Just make sure you register the pack where appropriate (`/papi ecloud download <pack_name>`)
 
 ### Examples
